@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /visitors/{visitorId} {
+      allow create: if request.auth != null
+        && request.auth.token.phone_number == request.resource.data.phone
+        && request.resource.data.keys().hasAll(['name', 'phone', 'email', 'wish', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.email is string
+        && request.resource.data.wish is string;
+      allow read, update, delete: if false;
+    }
+  }
+}
