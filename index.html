@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,13 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Santa's Little Surprise 🎄</title>
   <link rel="stylesheet" href="style.css">
+
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 </head>
+
 <body>
   <main class="shell">
     <div class="snow" aria-hidden="true">❄ ✦ ❄</div>
+
     <section class="panel" id="welcome">
       <p class="eyebrow">🎄 A little Christmas surprise 🎄</p>
       <h1>Want to know what Santa has in his backpack?</h1>
@@ -22,18 +26,35 @@
     <section class="panel hidden" id="formPanel">
       <p class="eyebrow">🎅 Santa's guest list</p>
       <h2>Fill out the details below</h2>
+
       <form id="detailsForm">
-        <label>Name<input id="name" type="text" maxlength="80" autocomplete="name" required></label>
-        <label>Phone number<input id="phone" type="tel" inputmode="tel" placeholder="+91XXXXXXXXXX" autocomplete="tel" required></label>
-        <label>Email<input id="email" type="email" maxlength="120" autocomplete="email" required></label>
-        <label>Make a wish to Santa<textarea id="wish" rows="3" maxlength="500" required></textarea></label>
-        <div id="recaptcha-container"></div>
-        <button class="primary" type="submit" id="sendOtpBtn">Send OTP</button>
+        <label>
+          Name
+          <input id="name" type="text" maxlength="80" autocomplete="name" required>
+        </label>
+
+        <label>
+          Phone number
+          <input id="phone" type="tel" inputmode="tel"
+            placeholder="+91XXXXXXXXXX" autocomplete="tel" required>
+        </label>
+
+        <label>
+          Email
+          <input id="email" type="email" maxlength="120"
+            autocomplete="email" required>
+        </label>
+
+        <label>
+          Make a wish to Santa
+          <textarea id="wish" rows="3" maxlength="500" required></textarea>
+        </label>
+
+        <button class="primary" type="submit" id="sendOtpBtn">
+          Verify Email & Continue
+        </button>
       </form>
-      <div id="otpArea" class="hidden">
-        <label>Enter the 6-digit OTP<input id="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}"></label>
-        <button class="primary" id="verifyBtn" type="button">Verify OTP & reveal</button>
-      </div>
+
       <p id="status" class="status" role="status"></p>
     </section>
 
@@ -41,10 +62,13 @@
       <p class="eyebrow">🎁 Santa's surprise is here!</p>
       <h2>Merry Christmas! 🎄</h2>
       <p class="sub">Your surprise has been unlocked.</p>
-      <img class="surprise" src="assets/santa-surprise.webp" alt="Your Christmas surprise">
+      <img class="surprise" src="assets/santa-surprise.webp"
+        alt="Your Christmas surprise">
     </section>
+
     <p class="footer">Made with a little Christmas magic ✨</p>
   </main>
+
   <script src="firebase-config.js"></script>
   <script src="app.js"></script>
 </body>
