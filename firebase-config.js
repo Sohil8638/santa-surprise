@@ -1,10 +1,10 @@
-// 1. Create a Firebase project at https://console.firebase.google.com/
-// 2. Add a Web App and paste its config values below.
-// 3. Enable Authentication > Sign-in method > Phone.
-// 4. Create a Firestore database.
+
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyBwBVLWgP7Zonj5Rfhig6hyBLK5R0BeWuA",
+  authDomain: "ashik-f02fb.firebaseapp.com",
+  projectId: "ashik-f02fb",
+  storageBucket: "ashik-f02fb.firebasestorage.app",
+  messagingSenderId: "55724770408",
+  appId: "1:55724770408:web:5632c99e3c6b0470ad27dd",
+  measurementId: "G-TWL6KPNGQV"
 };
